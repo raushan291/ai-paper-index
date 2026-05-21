@@ -4,14 +4,16 @@ A structured and curated collection of foundational and modern research papers a
 
 ### Fundamentals
 1. [ ] Batch Normalization - https://arxiv.org/pdf/1502.03167
-2. [ ] Dropout - https://www.cs.toronto.edu/~rsalakhu/papers/srivastava14a.pdf
-3. [ ] SGD - https://arxiv.org/pdf/1609.04747
-4. [ ] Adam - https://arxiv.org/pdf/1412.6980
-5. [ ] Focal Loss - https://arxiv.org/pdf/1708.02002
-6. [ ] Angular loss - https://arxiv.org/pdf/1708.01682
-7. [ ] Triplet loss - https://arxiv.org/pdf/1503.03832
-8. [ ] ArcFace loss - https://arxiv.org/pdf/1801.07698  
-9. [ ] CTC Los - https://www.cs.toronto.edu/~graves/icml_2006.pdf
+2. [ ] Layer Normalization - https://arxiv.org/pdf/1607.06450
+3. [ ] Instance Normalization - https://arxiv.org/pdf/1607.08022
+4. [ ] Dropout - https://www.cs.toronto.edu/~rsalakhu/papers/srivastava14a.pdf
+5. [ ] SGD - https://arxiv.org/pdf/1609.04747
+6. [ ] Adam - https://arxiv.org/pdf/1412.6980
+7. [ ] Focal Loss - https://arxiv.org/pdf/1708.02002
+8. [ ] Angular loss - https://arxiv.org/pdf/1708.01682
+9. [ ] Triplet loss - https://arxiv.org/pdf/1503.03832
+10. [ ] ArcFace loss - https://arxiv.org/pdf/1801.07698  
+11. [ ] CTC Los - https://www.cs.toronto.edu/~graves/icml_2006.pdf
 
 ### Image Processing
 1. [ ] GMM - https://www.ece.iastate.edu/~namrata/EE527_Spring08/Dempster77.pdf
